@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">Culinary Assistant</string>
+
+    <string name="welcome_message">Добро пожаловать в кулинарный помощник!</string>
+    <string name="view_recipes">Просмотр рецептов</string>
+    <string name="language_select">Выберите язык:</string>
+    <string name="language_already_selected">Этот язык уже выбран</string>
+
+    <string name="category_breakfast">Завтрак</string>
+    <string name="category_lunch">Обед</string>
+    <string name="category_dinner">Ужин</string>
+
+    <string name="filter_all">Все</string>
+    <string name="filter_breakfast">Завтраки</string>
+    <string name="filter_lunch">Обеды</string>
+    <string name="filter_dinner">Ужины</string>
+
+    <string name="recipe_breakfast_name">Овсяная каша с ягодами</string>
+    <string name="recipe_lunch_name">Куриный суп с лапшой</string>
+    <string name="recipe_dinner_name">Лосось с овощами на пару</string>
+
+    <string name="recipe_breakfast_ingredients">Ингредиенты:\n• Овсяные хлопья - 50 г\n• Молоко - 200 мл\n• Вода - 100 мл\n• Свежие ягоды - 100 г\n• Мед - 1 ст. ложка\n• Щепотка соли</string>
+    <string name="recipe_breakfast_steps">Приготовление:\n1. Смешайте молоко и воду, доведите до кипения.\n2. Добавьте овсяные хлопья и соль.\n3. Варите 5-7 минут, помешивая.\n4. Снимите с огня, добавьте мед.\n5. Подавайте с ягодами.</string>
+
+    <string name="recipe_lunch_ingredients">Ингредиенты:\n• Куриное филе - 300 г\n• Морковь - 1 шт\n• Лук - 1 шт\n• Картофель - 3 шт\n• Лапша - 100 г\n• Соль, перец, лавровый лист</string>
+    <string name="recipe_lunch_steps">Приготовление:\n1. Куриное филе варите 20 минут.\n2. Добавьте нарезанный картофель.\n3. Морковь и лук обжарьте.\n4. Добавьте зажарку в суп.\n5. Добавьте лапшу, варите 5 минут.\n6. Посолите, поперчите.</string>
+
+    <string name="recipe_dinner_ingredients">Ингредиенты:\n• Филе лосося - 2 шт\n• Лимон - 1 шт\n• Брокколи - 200 г\n• Морковь - 1 шт\n• Кабачок - 1 шт\n• Соль, перец, оливковое масло</string>
+    <string name="recipe_dinner_steps">Приготовление:\n1. Рыбу посолите, поперчите, сбрызните лимоном.\n2. Овощи нарежьте и выложите в пароварку.\n3. Сверху выложите рыбу.\n4. Готовьте на пару 15-20 минут.</string>
+
+    <string name="ingredients_title">Ингредиенты:</string>
+    <string name="steps_title">Приготовление:</string>
+    <string name="play_audio">Озвучить рецепт</string>
+    <string name="watch_video">Смотреть видео</string>
+    <string name="video_not_available">Видео недоступно</string>
+    <string name="no_recipes">Нет рецептов в этой категории</string>
+    <string name="tts_not_ready">Голосовой синтезатор не готов</string>
+    <string name="tts_lang_not_supported">Язык не поддерживается</string>
+    <string name="tts_init_failed">Ошибка инициализации</string>
+    <string name="recipe_audio_intro">Озвучивание рецепта. Следуйте инструкциям.</string>
+</resources>

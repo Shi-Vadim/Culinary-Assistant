@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Culinary Assistant</string>
+    <string name="welcome_message">Willkommen beim Kochassistenten!</string>
+    <string name="view_recipes">Rezepte anzeigen</string>
+    <string name="language_select">Sprache auswählen:</string>
+    <string name="language_already_selected">Diese Sprache ist bereits ausgewählt</string>
+    <string name="category_breakfast">Frühstück</string>
+    <string name="category_lunch">Mittagessen</string>
+    <string name="category_dinner">Abendessen</string>
+    <string name="filter_all">Alle</string>
+    <string name="filter_breakfast">Frühstück</string>
+    <string name="filter_lunch">Mittagessen</string>
+    <string name="filter_dinner">Abendessen</string>
+    <string name="recipe_breakfast_name">Haferbrei mit Beeren</string>
+    <string name="recipe_lunch_name">Hühnernudelsuppe</string>
+    <string name="recipe_dinner_name">Gedämpfter Lachs mit Gemüse</string>
+    <string name="recipe_breakfast_ingredients">Zutaten:\n• Haferflocken - 50 g\n• Milch - 200 ml\n• Wasser - 100 ml\n• Frische Beeren - 100 g\n• Honig - 1 EL\n• Prise Salz</string>
+    <string name="recipe_breakfast_steps">Zubereitung:\n1. Milch und Wasser zum Kochen bringen.\n2. Haferflocken und Salz hinzufügen.\n3. 5-7 Minuten unter Rühren kochen.\n4. Vom Herd nehmen, Honig hinzufügen.\n5. Mit Beeren servieren.</string>
+    <string name="recipe_lunch_ingredients">Zutaten:\n• Hähnchenbrust - 300 g\n• Karotte - 1 Stk\n• Zwiebel - 1 Stk\n• Kartoffel - 3 Stk\n• Nudeln - 100 g\n• Salz, Pfeffer, Lorbeerblatt</string>
+    <string name="recipe_lunch_steps">Zubereitung:\n1. Hähnchenbrust 20 Minuten kochen.\n2. Kartoffeln hinzufügen.\n3. Karotte und Zwiebel anbraten.\n4. Angeschmortes Gemüse zur Suppe geben.\n5. Nudeln hinzufügen, 5 Minuten kochen.\n6. Mit Salz und Pfeffer würzen.</string>
+    <string name="recipe_dinner_ingredients">Zutaten:\n• Lachsfilet - 2 Stk\n• Zitrone - 1 Stk\n• Brokkoli - 200 g\n• Karotte - 1 Stk\n• Zucchini - 1 Stk\n• Salz, Pfeffer, Olivenöl</string>
+    <string name="recipe_dinner_steps">Zubereitung:\n1. Lachs mit Salz, Pfeffer und Zitrone würzen.\n2. Gemüse schneiden und in Dampfgarer legen.\n3. Lachs darauf legen.\n4. 15-20 Minuten dämpfen.</string>
+    <string name="ingredients_title">Zutaten:</string>
+    <string name="steps_title">Zubereitung:</string>
+    <string name="play_audio">Rezept vorlesen</string>
+    <string name="watch_video">Video ansehen</string>
+    <string name="video_not_available">Video nicht verfügbar</string>
+    <string name="no_recipes">Keine Rezepte in dieser Kategorie</string>
+    <string name="tts_not_ready">Sprachsynthese nicht bereit</string>
+    <string name="tts_lang_not_supported">Sprache nicht unterstützt</string>
+    <string name="tts_init_failed">Fehler bei der Sprachsynthese</string>
+    <string name="recipe_audio_intro">Rezept wird vorgelesen. Befolgen Sie die Anweisungen.</string>
+</resources>

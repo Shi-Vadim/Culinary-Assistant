@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Culinary Assistant</string>
+    <string name="welcome_message">Welcome to Culinary Assistant!</string>
+    <string name="view_recipes">View Recipes</string>
+    <string name="language_select">Select language:</string>
+    <string name="language_already_selected">This language is already selected</string>
+    <string name="category_breakfast">Breakfast</string>
+    <string name="category_lunch">Lunch</string>
+    <string name="category_dinner">Dinner</string>
+    <string name="filter_all">All</string>
+    <string name="filter_breakfast">Breakfasts</string>
+    <string name="filter_lunch">Lunches</string>
+    <string name="filter_dinner">Dinners</string>
+    <string name="recipe_breakfast_name">Oatmeal with Berries</string>
+    <string name="recipe_lunch_name">Chicken Noodle Soup</string>
+    <string name="recipe_dinner_name">Steamed Salmon with Vegetables</string>
+    <string name="recipe_breakfast_ingredients">Ingredients:\n• Oatmeal - 50 g\n• Milk - 200 ml\n• Water - 100 ml\n• Fresh berries - 100 g\n• Honey - 1 tbsp\n• Pinch of salt</string>
+    <string name="recipe_breakfast_steps">Instructions:\n1. Mix milk and water, bring to boil.\n2. Add oatmeal and salt.\n3. Cook for 5-7 minutes, stirring.\n4. Remove from heat, add honey.\n5. Serve with berries.</string>
+    <string name="recipe_lunch_ingredients">Ingredients:\n• Chicken breast - 300 g\n• Carrot - 1 pc\n• Onion - 1 pc\n• Potato - 3 pcs\n• Noodles - 100 g\n• Salt, pepper, bay leaf</string>
+    <string name="recipe_lunch_steps">Instructions:\n1. Cook chicken breast for 20 minutes.\n2. Add chopped potatoes.\n3. Sauté carrot and onion.\n4. Add sautéed vegetables to soup.\n5. Add noodles, cook for 5 minutes.\n6. Season with salt and pepper.</string>
+    <string name="recipe_dinner_ingredients">Ingredients:\n• Salmon fillet - 2 pcs\n• Lemon - 1 pc\n• Broccoli - 200 g\n• Carrot - 1 pc\n• Zucchini - 1 pc\n• Salt, pepper, olive oil</string>
+    <string name="recipe_dinner_steps">Instructions:\n1. Season salmon with salt, pepper, lemon juice.\n2. Chop vegetables and place in steamer.\n3. Place salmon on top.\n4. Steam for 15-20 minutes.</string>
+    <string name="ingredients_title">Ingredients:</string>
+    <string name="steps_title">Instructions:</string>
+    <string name="play_audio">Read recipe aloud</string>
+    <string name="watch_video">Watch video</string>
+    <string name="video_not_available">Video not available</string>
+    <string name="no_recipes">No recipes in this category</string>
+    <string name="tts_not_ready">Text-to-speech not ready</string>
+    <string name="tts_lang_not_supported">Language not supported</string>
+    <string name="tts_init_failed">Failed to initialize text-to-speech</string>
+    <string name="recipe_audio_intro">Reading recipe aloud. Follow the instructions.</string>
+</resources>
